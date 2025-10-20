@@ -1,5 +1,7 @@
 import streamlit as st
 
+st.title("Berra Çakır")
+
 bordro=st.checkbox("bordro")
 gelir=st.number_input("brüt yıllık gelirinizi giriniz")
 
@@ -40,3 +42,4 @@ st.write("yıllık gelir",gelir,
          "yıllık net gelir",net,
          "aylık brüt gelir",ay,
          "aylık net gelir",aynet)
+
